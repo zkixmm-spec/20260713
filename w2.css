@@ -1,0 +1,116 @@
+body{
+
+background:#222;
+
+color:white;
+
+font-family:Arial;
+
+text-align:center;
+
+}
+
+
+
+.game{
+
+width:500px;
+
+margin:50px auto;
+
+background:#333;
+
+padding:30px;
+
+border-radius:15px;
+
+}
+
+
+
+h1{
+
+color:gold;
+
+}
+
+
+
+.box{
+
+background:#444;
+
+padding:15px;
+
+margin:15px;
+
+border-radius:10px;
+
+}
+
+
+
+button{
+
+width:220px;
+
+padding:12px;
+
+margin:5px;
+
+font-size:16px;
+
+cursor:pointer;
+
+border-radius:8px;
+
+}
+
+
+
+button:hover{
+
+background:#ffd700;
+
+}
+
+
+
+#weapon{
+
+font-size:40px;
+
+color:#00ffff;
+
+}
+
+
+
+#result{
+
+height:30px;
+
+color:#ffcc00;
+
+font-size:20px;
+
+}
+
+.pop {
+    animation: pop 0.2s ease;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(1);
+        color: white;
+    }
+    50% {
+        transform: scale(1.3);
+        color: gold;
+    }
+    100% {
+        transform: scale(1);
+        color: white;
+    }
+}

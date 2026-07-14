@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+<meta charset="UTF-8">
+<title>광산 무기 강화 게임</title>
+
+<link rel="stylesheet" href="w2.css">
+
+</head>
+
+
+<body>
+
+
+<div class="game">
+
+<h1>⛏ 광산 무기 강화 게임</h1>
+
+
+<div class="box">
+
+<h2>
+💰 보유 골드 :
+<span id="gold">0</span>G
+</h2>
+
+
+<h3>
+🏦 광산 :
+<span id="mineGold">0</span>
+/
+<span id="mineMax">100</span>G
+</h3>
+
+</div>
+
+
+
+<div class="box">
+
+<h3>
+👷 광부 :
+<span id="minerCount">1</span>명
+</h3>
+
+
+<h3>
+🚚 자동 운반기 :
+<span id="collectorCount">0</span>대
+</h3>
+
+
+<h3>
+🪣 바구니 :
+<span id="basketSize">10</span>G
+</h3>
+
+
+<h3>
+⛏ 클릭 채굴 :
+<span id="clickPower">1</span>G
+</h3>
+
+
+</div>
+
+
+<button onclick="collectGold()">
+🪣 골드 퍼오기
+</button>
+
+<button onclick="clickMine()">
+⛏ 직접 채굴
+</button>
+
+
+<button onclick="hireMiner()">
+👷 광부 고용
+</button>
+
+
+<button onclick="buyCollector()">
+🚚 자동 운반기 구매
+</button>
+
+
+
+<button onclick="upgradePickaxe()">
+⛏ 곡괭이 강화
+</button>
+
+
+<button onclick="upgradeBasket()">
+🪣 바구니 강화
+</button>
+
+
+<button onclick="upgradeMine()">
+⛏ 광산 강화
+</button>
+
+
+
+
+<hr>
+
+
+<h2 id="weapon">
++0 검
+</h2>
+
+
+<button onclick="upgradeWeapon()">
+⚔ 무기 강화 (500G)
+</button>
+
+
+
+<p id="result"></p>
+
+
+</div>
+
+
+
+<script src="w2.js"></script>
+
+
+</body>
+</html>
